@@ -20,4 +20,3 @@
 - **Hardware & Embedded:** ESP32, ESP32-CAM, L298N Motor Driver, HC-SR04 Ultrasonic Sensor, SG90 Pan Servo
 - **Backend & AI:** Python, FastAPI, WebSockets, OpenCV, Ultralytics YOLOv8n, Local LLM
 - **Frontend:** Vanilla HTML5, CSS3, JavaScript, HTML5 Canvas
-```[cite: 2, 3, 4, 5]
