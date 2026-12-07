@@ -4,7 +4,7 @@
 
 ---
 
-## ✨ Key Features
+## ✨ Key Features 
 
 - **100% Local AI Autonomous Brain:** Zero cloud dependency. A local LLM evaluates live sensor telemetry, visual detections, and environmental scans to make real-time navigation and patrol decisions.
 - **Real-Time Computer Vision:** Low-latency **ESP32-CAM** MJPEG video streaming paired with **YOLOv8n** object detection for instant obstacle, person, and hazard awareness.
