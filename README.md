@@ -11,7 +11,7 @@
 - **180° Environmental Scanning & 2D Radar:** Sweeps its surroundings using an ultrasonic sensor on a pan servo to build a live, egocentric 2D obstacle and object map rendered on an HTML5 Canvas.
 - **Dual-Mode Operations:** Seamlessly switch between manual teleoperation (keyboard & on-screen D-pad) and full AI autonomous mode with a single click.
 - **Multi-Layer Safety Interlocks:** Hardware and software proximity guardrails, instant emergency stop, active braking, and connection-loss failsafes keep the rover safe in unpredictable environments.
-- **Tactical Mission Control HUD:** Dark-mode web & native desktop interface featuring live bounding-box overlays, real-time telemetry, an AI reasoning terminal, and automated incident logging with visual evidence snapshots.  
+- **Tactical Mission Control HUD:** Dark-mode web & native desktop interface featuring live bounding-box overlays, real-time telemetry, an AI reasoning terminal, and automated incident logging with visual evidence snapshots. 
 
 ---
 
